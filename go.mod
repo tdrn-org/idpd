@@ -91,7 +91,7 @@ require (
 	github.com/tdrn-org/go-pool v0.0.5
 	github.com/tdrn-org/go-tlsconf v0.0.15
 	github.com/zitadel/oidc/v3 v3.53.2
-	github.com/zitadel/saml v0.4.1
+	github.com/zitadel/saml v0.4.2
 	golang.org/x/crypto v0.59.0
 	golang.org/x/oauth2 v0.38.0
 	golang.org/x/text v0.44.0
