@@ -88,7 +88,7 @@ require (
 	github.com/tdrn-org/go-httpserver v0.1.7
 	github.com/tdrn-org/go-log v0.6.4
 	github.com/tdrn-org/go-notify v0.1.3
-	github.com/tdrn-org/go-pool v0.0.5
+	github.com/tdrn-org/go-pool v0.0.6
 	github.com/tdrn-org/go-tlsconf v0.0.15
 	github.com/zitadel/oidc/v3 v3.53.2
 	github.com/zitadel/saml v0.4.1
