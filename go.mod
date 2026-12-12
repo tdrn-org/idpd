@@ -94,7 +94,7 @@ require (
 	github.com/zitadel/saml v0.4.2
 	golang.org/x/crypto v0.59.0
 	golang.org/x/oauth2 v0.38.0
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 )
 
 tool github.com/swaggo/swag/cmd/swag
