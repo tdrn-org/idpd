@@ -16,13 +16,13 @@
   "devDependencies": {
     "@sveltejs/adapter-static": "^4.0.1",
     "@sveltejs/kit": "^3.5.2",
-    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@tailwindcss/vite": "^4.3.5",
-    "@lucide/svelte": "^1.93.0",
-    "svelte": "^5.61.1",
+    "@lucide/svelte": "^1.96.0",
+    "svelte": "^5.63.0",
     "svelte-check": "^4.8.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vite": "^8.4.4"
+    "vite": "^8.4.5"
   }
 }
